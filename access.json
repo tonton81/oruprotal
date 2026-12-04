@@ -32,6 +32,11 @@
       "echo_access": "allow"
     },
     {
+      "alias": "bl",
+      "id1": "fritz",
+      "id2": "fritz"
+    },
+    {
       "alias": "TBSB-EXCEL",
       "id": "NDA2NDE1OUU5RDlG",
       "yms_access": "allow",
