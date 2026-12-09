@@ -55,8 +55,8 @@
       "echo_access": "allow"
     },
     {
-      "alias": "MSTPIRE",
-      "id": "Vm10YWEyTXlSblJTYTJoWFltczFTMVZ0Y3pCa01VNVdWMnRPYVZJd05UQldiRkYzVUZFOVBRPT0=",
+      "alias": "MSTPIREVm10YWEyTXlSblJTYTJoWFltczFTMVZ0Y3pCa01VNVdWMnRPYVZJd05UQldiRkYzVUZFOVBRPT0=",
+      "id": "DISABLED",
       "yms_access": "allow",
       "echo_access": "allow"
     },
