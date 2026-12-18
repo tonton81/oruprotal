@@ -26,6 +26,12 @@
       "echo_access": "allow"
     },
     {
+      "alias": "YANERIC",
+      "id": "Vm1wR2ExSXlVbFpsUmxwWFltMTRiMVpxVGs5aWJGVjNZVVprYTFadVFsbFZiWEJIWVZaT1IxSlVhejA9",
+      "yms_access": "allow",
+      "echo_access": "allow"
+    },
+    {
       "alias": "SYLVAIN",
       "id": "Vm14U1QyTXlUWGxWYmxKVFltdEtjRmxXVmt0V2JIQkhZVVYwYUdKVmJEWldWM0JEV1ZaV1ZVMUVhejA9",
       "yms_access": "allow",
